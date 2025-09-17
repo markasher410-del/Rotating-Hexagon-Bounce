@@ -22,6 +22,23 @@
 
 无需构建，直接打开 `index.html` 即可在浏览器中运行。推荐使用现代浏览器（Chrome、Edge、Firefox、Safari）。
 
+## 在线试玩（Live Demo）
+
+- 在线游玩（GitHub Pages）：
+  - https://markasher410-del.github.io/Rotating-Hexagon-Bounce/
+  - 如果暂未开启 Pages，请按下方步骤开启。
+
+开启 GitHub Pages 方法：
+
+- 进入仓库 Settings → Pages → Build and deployment
+- Source 选择 “Deploy from a branch”
+- Branch 选择 `main`，目录选择 `/ (root)` → 保存
+- 等待 1–2 分钟，状态变为 Active 后，上面的链接即会生效
+
+临时预览（未启用 Pages 也可用）：
+
+- https://htmlpreview.github.io/?https://raw.githubusercontent.com/markasher410-del/Rotating-Hexagon-Bounce/main/index.html
+
 ## 控件说明
 
 - 球 A（蓝白）/ 球 B（黄色）
